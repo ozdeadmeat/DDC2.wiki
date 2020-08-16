@@ -1,14 +1,14 @@
 # Index
 
-Installation Instructional Videos
+## Installation Instructional Videos
 
-Written Installation Instructions
+## Written Installation Instructions
 
 
 
 # Special thanks
 
-**AEF Wedgie **for his knowledge of Node-Red and integration expertise and patience.
+**AEF Wedgie ** for his knowledge of Node-Red and integration expertise and patience.
 
 **AEF Zyfr** for his wealth of knowledge regarding all things DCS and LUA.
 
