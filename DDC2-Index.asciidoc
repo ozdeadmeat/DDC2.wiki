@@ -22,14 +22,12 @@ https://www.youtube.com/watch?v=DcPSgh7hC34&list=PLwqjzOGHg7Fd0d7SnCkATvtzBdTK8d
 https://www.youtube.com/watch?v=hzWxOe2-38o&list=PLwqjzOGHg7Fd0d7SnCkATvtzBdTK8dgWw&index=6[Installing DDC2 - Video #5 - DDC2 Installation & Configuration & Testing]
 
 
+### https://github.com/ozdeadmeat/DDC2/wiki/RELEASE-NOTES[Release Notes]
 
-# Special thanks
+### Special thanks
 
 **AEF Wedgie** for his knowledge of Node-Red and integration expertise and patience.
 
 **AEF Zyfr** for his wealth of knowledge regarding all things DCS and LUA.
 
 **AEF MrPing** for his knowledge in all things DCS Dedicated Server.
-***
-
-***
