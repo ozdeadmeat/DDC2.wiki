@@ -1,33 +1,16 @@
 
-Hello and welcome to the DDC2 Github Wiki. 
+Hello and welcome to the Discord to DCS Command & Control (DDC2) Github Wiki. 
 
 https://www.youtube.com/watch?v=Zv5um2K3KKA&list=PLwqjzOGHg7Fd0d7SnCkATvtzBdTK8dgWw&index=1[Introduction to DDC2]
 
-## Installation Instructional Videos
+The above video covers a brief explanation of what the DDC2 is, how it works and a quick demonstration.
 
-I have generated some Instructional videos that cover the entire installation process of DCS Dedicated Servers. This series also includes a detailed set of instructions on getting DDC2 and supporting applications installed onto your DCS Server.
+# Contents
 
-https://www.youtube.com/watch?v=Zv5um2K3KKA&list=PLwqjzOGHg7Fd0d7SnCkATvtzBdTK8dgWw&index=2[Installing DDC2 - Video #1 - Initial Server Setup]
+https://trello.com/b/NerHUp2T/ddc2[DDC2 KANBAN board] (Covers what I am currently working on with DDC2 as well as new Features / backlog)
 
+https://discord.gg/AZtE9Ew[ManCave / DDC2 Support Discord Server]
 
-https://www.youtube.com/watch?v=uEyjJCD1xAc&list=PLwqjzOGHg7Fd0d7SnCkATvtzBdTK8dgWw&index=3[Installing DDC2 - Video #2 - Server Installation & Configuration]
-
-
-https://www.youtube.com/watch?v=DcPSgh7hC34&list=PLwqjzOGHg7Fd0d7SnCkATvtzBdTK8dgWw&index=4[Installing DDC2 - Video #3 - Discord Server Setup & Discord Bot Registration]
+https://www.patreon.com/ozdeadmeat[Patreon]
 
 
-https://www.youtube.com/watch?v=DcPSgh7hC34&list=PLwqjzOGHg7Fd0d7SnCkATvtzBdTK8dgWw&index=5[Installing DDC2 - Video #4 - Node-Red Installation and Setup]
-
-
-https://www.youtube.com/watch?v=hzWxOe2-38o&list=PLwqjzOGHg7Fd0d7SnCkATvtzBdTK8dgWw&index=6[Installing DDC2 - Video #5 - DDC2 Installation & Configuration & Testing]
-
-
-### https://github.com/ozdeadmeat/DDC2/wiki/RELEASE-NOTES[Release Notes]
-
-### Special thanks
-
-**AEF Wedgie** for his knowledge of Node-Red and integration expertise and patience.
-
-**AEF Zyfr** for his wealth of knowledge regarding all things DCS and LUA.
-
-**AEF MrPing** for his knowledge in all things DCS Dedicated Server.
