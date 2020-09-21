@@ -13,4 +13,10 @@ https://discord.gg/AZtE9Ew[ManCave / DDC2 Support Discord Server]
 
 https://www.patreon.com/ozdeadmeat[Patreon]
 
+### [Installation Instructions](https://github.com/ozdeadmeat/DDC2/wiki/Installation-Instructions)
+
+### [Special Thanks](https://github.com/ozdeadmeat/DDC2/wiki/Credits)
+
+### [Release Notes](https://github.com/ozdeadmeat/DDC2/wiki/RELEASE-NOTES)
+
 
