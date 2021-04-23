@@ -1,7 +1,11 @@
 ### Special thanks
 
-**AEF Wedgie** for his knowledge of Node-Red and integration expertise and patience.
+**Wedgie | 161SQN** for his knowledge of Node-Red and integration expertise and patience.
 
-**AEF Zyfr** for his wealth of knowledge regarding all things DCS and LUA.
+**Zyfr | 161SQN** for his wealth of knowledge regarding all things DCS and LUA.
 
-**AEF MrPing** for his knowledge in all things DCS Dedicated Server.
+**MrPing | 161SQN** for his knowledge in all things DCS Dedicated Server.
+
+Rob from HypeMan for showing me DCS UDP Ports and Event Handlers.
+
+Jeffrey Friedl for his work on JSON.lua
