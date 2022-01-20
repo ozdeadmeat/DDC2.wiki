@@ -11,9 +11,11 @@ The above video covers a brief explanation of what the DDC2 is, how it works and
 
 ### [DDC2 KANBAN board](https://trello.com/b/NerHUp2T/ddc2) (Covers what I am currently working on with DDC2 as well as new Features / backlog)
 
-### [ManCave / DDC2 Support Discord Server](https://discord.gg/AZtE9Ew)
+### [DDC2 Support Discord Server](https://discord.gg/pZ5tNvKxUf)
 
 ### [Patreon](https://www.patreon.com/ozdeadmeat)
+
+### [PayPal Donations](https://www.paypal.com/donate/?business=4K2HH4RF6RZEU&no_recurring=0&item_name=This+donation+link+is+to+support+DCS+to+Discord+Command+and+%0AControl+%28DDC2%29+Development.+Thank+you+for+your+support.+%3A%29&currency_code=AUD)
 
 ### [Special Thanks](https://github.com/ozdeadmeat/DDC2/wiki/Credits)
 
